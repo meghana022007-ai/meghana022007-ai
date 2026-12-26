@@ -28,42 +28,33 @@ My interests lie at the intersection of frontend engineering, user experience de
 
 ---
 
+
 ## Technical Toolkit
 
 ### Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-18171F?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-18171F?style=flat-square&logo=css&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-18171F?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-18171F?style=flat-square&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-18171F?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-18171F?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18171F?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+[![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark)](https://skillicons.dev)
 
 ### Backend & Database
 
-![Python](https://img.shields.io/badge/Python-18171F?style=flat-square&logo=python&logoColor=3776AB)
-![Flask](https://img.shields.io/badge/Flask-18171F?style=flat-square&logo=flask&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-18171F?style=flat-square&logo=supabase&logoColor=3FCF8E)
+[![Backend Skills](https://skillicons.dev/icons?i=python,flask,supabase&theme=dark)](https://skillicons.dev)
 
 ### Design & Motion
 
-![Figma](https://img.shields.io/badge/Figma-18171F?style=flat-square&logo=figma&logoColor=F24E1E)
-![GSAP](https://img.shields.io/badge/GSAP-18171F?style=flat-square&logo=gsap&logoColor=88CE02)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-18171F?style=flat-square&logo=framer&logoColor=B4A4D5)
+[![Design Skills](https://skillicons.dev/icons?i=figma&theme=dark)](https://skillicons.dev)
+
+GSAP · Framer Motion
 
 ### Development Tools
 
-![Git](https://img.shields.io/badge/Git-18171F?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-18171F?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-18171F?style=flat-square&logoColor=007ACC)
-![Vercel](https://img.shields.io/badge/Vercel-18171F?style=flat-square&logo=vercel&logoColor=white)
+[![Development Tools](https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark)](https://skillicons.dev)
 
 ### Cybersecurity Interests
 
 Application Security · Phishing Awareness · Secure Web Development · Threat Identification
 
 ---
+
 
 ## Selected Projects
 
