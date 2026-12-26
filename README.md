@@ -1,11 +1,11 @@
 
+
 <div align="center">
 
-# MEGHANA N
+<img src="./banner.png" alt="Meghana N — Development, Design and Security" width="100%"/>
 
 **Frontend Developer · UI/UX Designer · Cybersecurity Enthusiast**
 
-*Designed to feel. Built to work.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-18171F?style=for-the-badge&logo=vercel&logoColor=B4A4D5)](https://portfolio-beige-three-7gh9o4foe1.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-18171F?style=for-the-badge&logo=linkedin&logoColor=B4A4D5)](https://www.linkedin.com/in/meghana-n-b208a4321/)
